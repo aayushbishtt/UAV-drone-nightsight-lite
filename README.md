@@ -6,7 +6,9 @@
 
 <!-- On github.com: edit this README, delete the next line and drag night-site-cv.mp4 into its place.
      GitHub replaces it with a https://github.com/user-attachments/assets/... link that plays inline. -->
-VIDEO_LINK_GOES_HERE
+https://github.com/user-attachments/assets/525851fd-a0b3-4bb6-aa50-6e4a7506317e
+
+
 
 <sub>Screen recording of the live demo (`nightsight demo`) on a MacBook Air M4 CPU, replaying real night test frames from DroneVehicle (mean brightness 10–40 / 255). Panels: the drone camera input (shown at 4× display gain), detections of the 3.2 MB INT8 model, the thermal camera with ground truth (**never seen by the model**), and live latency stats. Keys F / I switch between the FP32 and INT8 models.</sub>
 
