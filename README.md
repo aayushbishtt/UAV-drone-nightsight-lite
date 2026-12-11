@@ -2,9 +2,15 @@
 
 **Vehicle detection for small drones at night, from a cheap low-resolution RGB camera, on a CPU.**
 
-![Four-panel demo: dark drone camera input, detections, thermal ground truth, live stats](docs/img/demo.gif)
+## Demo
 
-*Real night test frames (mean brightness 10–40 / 255) shown at 4× display gain. Top right: detections of the 3.2 MB INT8 model on the MacBook Air M4 CPU. Bottom left: the thermal camera with ground truth, which the model never sees.*
+<!-- On github.com: edit this README, delete the next line and drag night-site-cv.mp4 into its place.
+     GitHub replaces it with a https://github.com/user-attachments/assets/... link that plays inline. -->
+VIDEO_LINK_GOES_HERE
+
+<sub>Screen recording of the live demo (`nightsight demo`) on a MacBook Air M4 CPU, replaying real night test frames from DroneVehicle (mean brightness 10–40 / 255). Panels: the drone camera input (shown at 4× display gain), detections of the 3.2 MB INT8 model, the thermal camera with ground truth (**never seen by the model**), and live latency stats. Keys F / I switch between the FP32 and INT8 models.</sub>
+
+---
 
 A 2.7 M-parameter rotated-box detector (YOLO11n-OBB) trained on realistically degraded 320×256 drone imagery, quantized to INT8 for ONNX Runtime on CPU, plus an experiment in distilling a thermal-camera teacher into the RGB-only student.
 
