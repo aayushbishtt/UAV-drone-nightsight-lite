@@ -1,0 +1,38 @@
+{
+  "models/student_int8_allops.onnx": {
+    "classes": {
+      "all": {
+        "mAP50": 0.6233,
+        "mAP50-95": 0.3587,
+        "n_images": 1469
+      },
+      "day": {
+        "mAP50": 0.7066,
+        "mAP50-95": 0.4429,
+        "n_images": 885
+      },
+      "night": {
+        "mAP50": 0.5086,
+        "mAP50-95": 0.2523,
+        "n_images": 584
+      }
+    },
+    "agnostic": {
+      "all": {
+        "mAP50": 0.8354,
+        "mAP50-95": 0.4845,
+        "n_images": 1469
+      },
+      "day": {
+        "mAP50": 0.9418,
+        "mAP50-95": 0.6037,
+        "n_images": 885
+      },
+      "night": {
+        "mAP50": 0.6836,
+        "mAP50-95": 0.3222,
+        "n_images": 584
+      }
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "models/kd/student_l0/last.pt": {
+    "classes": {
+      "all": {
+        "mAP50": 0.1953,
+        "mAP50-95": 0.0838,
+        "n_images": 1469
+      },
+      "day": {
+        "mAP50": 0.1528,
+        "mAP50-95": 0.0737,
+        "n_images": 885
+      },
+      "night": {
+        "mAP50": 0.2368,
+        "mAP50-95": 0.0911,
+        "n_images": 584
+      }
+    }
+  },
+  "models/kd/student_l0_s1/last.pt": {
+    "classes": {
+      "all": {
+        "mAP50": 0.194,
+        "mAP50-95": 0.0835,
+        "n_images": 1469
+      },
+      "day": {
+        "mAP50": 0.1515,
+        "mAP50-95": 0.0712,
+        "n_images": 885
+      },
+      "night": {
+        "mAP50": 0.2437,
+        "mAP50-95": 0.0967,
+        "n_images": 584
+      }
+    }
+  },
+  "models/kd/student_l0_s2/last.pt": {
+    "classes": {
+      "all": {
+        "mAP50": 0.1796,
+        "mAP50-95": 0.0797,
+        "n_images": 1469
+      },
+      "day": {
+        "mAP50": 0.1375,
+        "mAP50-95": 0.0671,
+        "n_images": 885
+      },
+      "night": {
+        "mAP50": 0.2262,
+        "mAP50-95": 0.0915,
+        "n_images": 584
+      }
+    }
+  },
+  "models/kd/student_l30/last.pt": {
+    "classes": {
+      "all": {
+        "mAP50": 0.1894,
+        "mAP50-95": 0.0837,
+        "n_images": 1469
+      },
+      "day": {
+        "mAP50": 0.1586,
+        "mAP50-95": 0.0771,
+        "n_images": 885
+      },
+      "night": {
+        "mAP50": 0.2363,
+        "mAP50-95": 0.095,
+        "n_images": 584
+      }
+    }
+  },
+  "models/kd/student_l30_s1/last.pt": {
+    "classes": {
+      "all": {
+        "mAP50": 0.2034,
+        "mAP50-95": 0.0888,
+        "n_images": 1469
+      },
+      "day": {
+        "mAP50": 0.1587,
+        "mAP50-95": 0.0752,
+        "n_images": 885
+      },
+      "night": {
+        "mAP50": 0.2529,
+        "mAP50-95": 0.101,
+        "n_images": 584
+      }
+    }
+  },
+  "models/kd/student_l30_s2/last.pt": {
+    "classes": {
+      "all": {
+        "mAP50": 0.2084,
+        "mAP50-95": 0.0935,
+        "n_images": 1469
+      },
+      "day": {
+        "mAP50": 0.1651,
+        "mAP50-95": 0.083,
+        "n_images": 885
+      },
+      "night": {
+        "mAP50": 0.2513,
+        "mAP50-95": 0.1033,
+        "n_images": 584
+      }
+    }
+  }
+}

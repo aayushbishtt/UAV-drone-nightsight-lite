@@ -1,0 +1,48 @@
+[project]
+name = "nightsight"
+version = "0.1.0"
+description = "Low-light, low-resolution vehicle detection from drones, compressed for CPU."
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = { text = "AGPL-3.0-only" }
+dependencies = [
+    "ultralytics>=8.3.0",
+    # <2.15: newest release with a CUDA 12.6 build, the last CUDA line that
+    # still supports Ruche's V100 GPUs (sm_70). Same version on Mac and Ruche.
+    "torch>=2.2,<2.15",
+    "torchvision>=0.17",
+    "numpy>=1.26",
+    "opencv-python>=4.9",
+    "pyyaml>=6.0",
+    "onnx>=1.16",
+    "onnxruntime>=1.18",
+    "onnxslim>=0.1.30",
+]
+
+[project.scripts]
+nightsight = "nightsight.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+# On Linux (Ruche) take PyTorch from the CUDA 12.6 index; on macOS use PyPI (MPS build).
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu126", marker = "sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cu126", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nightsight"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not smoke'"
+markers = ["smoke: tiny overfit smoke tests (slower, need model weights)"]

@@ -1,0 +1,192 @@
+[
+  {
+    "model": "models/student_fp32.onnx",
+    "size_mb": 10.76,
+    "threads": 1,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 18.044,
+    "p95_ms": 18.918,
+    "mean_ms": 18.241,
+    "session_p50_min_ms": 17.997,
+    "session_p50_max_ms": 18.903,
+    "machine": {
+      "cpu": "Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz",
+      "os": "Linux 4.18.0-553.144.1.el8_10.x86_64",
+      "python": "3.12.4",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 40
+    }
+  },
+  {
+    "model": "models/student_fp32.onnx",
+    "size_mb": 10.76,
+    "threads": 4,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 8.954,
+    "p95_ms": 9.021,
+    "mean_ms": 8.972,
+    "session_p50_min_ms": 8.937,
+    "session_p50_max_ms": 8.979,
+    "machine": {
+      "cpu": "Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz",
+      "os": "Linux 4.18.0-553.144.1.el8_10.x86_64",
+      "python": "3.12.4",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 40
+    }
+  },
+  {
+    "model": "models/student_int8.onnx",
+    "size_mb": 3.14,
+    "threads": 1,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 37.417,
+    "p95_ms": 38.502,
+    "mean_ms": 37.589,
+    "session_p50_min_ms": 37.398,
+    "session_p50_max_ms": 37.691,
+    "machine": {
+      "cpu": "Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz",
+      "os": "Linux 4.18.0-553.144.1.el8_10.x86_64",
+      "python": "3.12.4",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 40
+    }
+  },
+  {
+    "model": "models/student_int8.onnx",
+    "size_mb": 3.14,
+    "threads": 4,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 21.448,
+    "p95_ms": 21.568,
+    "mean_ms": 21.441,
+    "session_p50_min_ms": 21.291,
+    "session_p50_max_ms": 21.493,
+    "machine": {
+      "cpu": "Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz",
+      "os": "Linux 4.18.0-553.144.1.el8_10.x86_64",
+      "python": "3.12.4",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 40
+    }
+  },
+  {
+    "model": "models/student_int8_allops.onnx",
+    "size_mb": 3.22,
+    "threads": 1,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 41.525,
+    "p95_ms": 41.599,
+    "mean_ms": 41.538,
+    "session_p50_min_ms": 41.465,
+    "session_p50_max_ms": 41.556,
+    "machine": {
+      "cpu": "Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz",
+      "os": "Linux 4.18.0-553.144.1.el8_10.x86_64",
+      "python": "3.12.4",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 40
+    }
+  },
+  {
+    "model": "models/student_int8_allops.onnx",
+    "size_mb": 3.22,
+    "threads": 4,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 24.309,
+    "p95_ms": 24.448,
+    "mean_ms": 24.294,
+    "session_p50_min_ms": 24.119,
+    "session_p50_max_ms": 24.36,
+    "machine": {
+      "cpu": "Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz",
+      "os": "Linux 4.18.0-553.144.1.el8_10.x86_64",
+      "python": "3.12.4",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 40
+    }
+  },
+  {
+    "model": "models/student_int8_u8.onnx",
+    "size_mb": 3.14,
+    "threads": 1,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 17.365,
+    "p95_ms": 17.418,
+    "mean_ms": 17.374,
+    "session_p50_min_ms": 17.336,
+    "session_p50_max_ms": 17.396,
+    "machine": {
+      "cpu": "Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz",
+      "os": "Linux 4.18.0-553.144.1.el8_10.x86_64",
+      "python": "3.12.4",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 40
+    }
+  },
+  {
+    "model": "models/student_int8_u8.onnx",
+    "size_mb": 3.14,
+    "threads": 4,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 12.235,
+    "p95_ms": 12.322,
+    "mean_ms": 12.22,
+    "session_p50_min_ms": 12.131,
+    "session_p50_max_ms": 12.283,
+    "machine": {
+      "cpu": "Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz",
+      "os": "Linux 4.18.0-553.144.1.el8_10.x86_64",
+      "python": "3.12.4",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 40
+    }
+  },
+  {
+    "model": "models/student_int8_u8_allops.onnx",
+    "size_mb": 3.22,
+    "threads": 1,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 15.258,
+    "p95_ms": 15.298,
+    "mean_ms": 15.264,
+    "session_p50_min_ms": 15.25,
+    "session_p50_max_ms": 15.29,
+    "machine": {
+      "cpu": "Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz",
+      "os": "Linux 4.18.0-553.144.1.el8_10.x86_64",
+      "python": "3.12.4",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 40
+    }
+  },
+  {
+    "model": "models/student_int8_u8_allops.onnx",
+    "size_mb": 3.22,
+    "threads": 4,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 10.599,
+    "p95_ms": 10.652,
+    "mean_ms": 10.602,
+    "session_p50_min_ms": 10.589,
+    "session_p50_max_ms": 10.607,
+    "machine": {
+      "cpu": "Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz",
+      "os": "Linux 4.18.0-553.144.1.el8_10.x86_64",
+      "python": "3.12.4",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 40
+    }
+  }
+]

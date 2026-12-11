@@ -1,0 +1,192 @@
+[
+  {
+    "model": "models/student_fp32.onnx",
+    "size_mb": 10.76,
+    "threads": 1,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 4.56,
+    "p95_ms": 4.701,
+    "mean_ms": 4.627,
+    "session_p50_min_ms": 4.55,
+    "session_p50_max_ms": 4.57,
+    "machine": {
+      "cpu": "Apple M4",
+      "os": "Darwin 27.2.0",
+      "python": "3.11.14",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 10
+    }
+  },
+  {
+    "model": "models/student_fp32.onnx",
+    "size_mb": 10.76,
+    "threads": 4,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 3.545,
+    "p95_ms": 4.214,
+    "mean_ms": 3.719,
+    "session_p50_min_ms": 3.503,
+    "session_p50_max_ms": 3.679,
+    "machine": {
+      "cpu": "Apple M4",
+      "os": "Darwin 27.2.0",
+      "python": "3.11.14",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 10
+    }
+  },
+  {
+    "model": "models/student_int8.onnx",
+    "size_mb": 3.14,
+    "threads": 1,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 7.323,
+    "p95_ms": 7.532,
+    "mean_ms": 7.405,
+    "session_p50_min_ms": 7.313,
+    "session_p50_max_ms": 7.329,
+    "machine": {
+      "cpu": "Apple M4",
+      "os": "Darwin 27.2.0",
+      "python": "3.11.14",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 10
+    }
+  },
+  {
+    "model": "models/student_int8.onnx",
+    "size_mb": 3.14,
+    "threads": 4,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 4.479,
+    "p95_ms": 6.861,
+    "mean_ms": 4.865,
+    "session_p50_min_ms": 4.001,
+    "session_p50_max_ms": 5.021,
+    "machine": {
+      "cpu": "Apple M4",
+      "os": "Darwin 27.2.0",
+      "python": "3.11.14",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 10
+    }
+  },
+  {
+    "model": "models/student_int8_allops.onnx",
+    "size_mb": 3.22,
+    "threads": 1,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 6.448,
+    "p95_ms": 7.8,
+    "mean_ms": 6.695,
+    "session_p50_min_ms": 6.3,
+    "session_p50_max_ms": 6.72,
+    "machine": {
+      "cpu": "Apple M4",
+      "os": "Darwin 27.2.0",
+      "python": "3.11.14",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 10
+    }
+  },
+  {
+    "model": "models/student_int8_allops.onnx",
+    "size_mb": 3.22,
+    "threads": 4,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 4.038,
+    "p95_ms": 5.258,
+    "mean_ms": 4.232,
+    "session_p50_min_ms": 3.962,
+    "session_p50_max_ms": 4.111,
+    "machine": {
+      "cpu": "Apple M4",
+      "os": "Darwin 27.2.0",
+      "python": "3.11.14",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 10
+    }
+  },
+  {
+    "model": "models/student_int8_u8.onnx",
+    "size_mb": 3.14,
+    "threads": 1,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 7.983,
+    "p95_ms": 8.528,
+    "mean_ms": 8.053,
+    "session_p50_min_ms": 7.814,
+    "session_p50_max_ms": 8.169,
+    "machine": {
+      "cpu": "Apple M4",
+      "os": "Darwin 27.2.0",
+      "python": "3.11.14",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 10
+    }
+  },
+  {
+    "model": "models/student_int8_u8.onnx",
+    "size_mb": 3.14,
+    "threads": 4,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 4.767,
+    "p95_ms": 6.676,
+    "mean_ms": 5.068,
+    "session_p50_min_ms": 4.557,
+    "session_p50_max_ms": 5.729,
+    "machine": {
+      "cpu": "Apple M4",
+      "os": "Darwin 27.2.0",
+      "python": "3.11.14",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 10
+    }
+  },
+  {
+    "model": "models/student_int8_u8_allops.onnx",
+    "size_mb": 3.22,
+    "threads": 1,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 6.719,
+    "p95_ms": 7.629,
+    "mean_ms": 6.829,
+    "session_p50_min_ms": 6.515,
+    "session_p50_max_ms": 6.899,
+    "machine": {
+      "cpu": "Apple M4",
+      "os": "Darwin 27.2.0",
+      "python": "3.11.14",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 10
+    }
+  },
+  {
+    "model": "models/student_int8_u8_allops.onnx",
+    "size_mb": 3.22,
+    "threads": 4,
+    "runs": 300,
+    "repeats": 5,
+    "p50_ms": 4.162,
+    "p95_ms": 6.86,
+    "mean_ms": 4.877,
+    "session_p50_min_ms": 3.865,
+    "session_p50_max_ms": 4.945,
+    "machine": {
+      "cpu": "Apple M4",
+      "os": "Darwin 27.2.0",
+      "python": "3.11.14",
+      "onnxruntime": "1.32.0",
+      "logical_cpus": 10
+    }
+  }
+]
